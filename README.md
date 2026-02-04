@@ -1,16 +1,26 @@
-## Hi there 👋
+💫 About Me:
+👨‍💻 I’m currently working on
+AI-powered platforms across career intelligence, digital transformation, smart enterprise automation, and IoT-based solutions, focusing on real-world impact and scalable architecture.
 
-<!--
-**wakaskhan17/wakaskhan17** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🤝 I’m looking to collaborate on
+AI products, SaaS platforms, smart city solutions, cloud infrastructure projects, and open-source tools that solve practical business and societal problems.
 
-Here are some ideas to get you started:
+🧩 I’m looking for help with
+Product scaling, UI/UX refinement, open-source contributions, and go-to-market strategies for AI-driven platforms.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🌱 I’m currently learning
+Advanced system design, full-stack development, AI agent orchestration, cloud-native architectures, and data-driven product strategy.
+
+💬 Ask me about
+AI platforms, cloud & data center infrastructure, digital transformation, project/program management, smart city tech, IoT, and automation frameworks.
+
+⚡ Fun fact
+I bridge business, technology, and execution — turning complex ideas into structured, delivery-focused solutions.
+
+🌐 Socials:
+LinkedIn Mastodon email
+
+💻 Tech Stack:
+Python TypeScript Markdown JavaScript HTML5 Java Firebase Prisma Notion Portfolio
+
+📊 GitHub Stats:
